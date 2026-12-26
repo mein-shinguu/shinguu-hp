@@ -1,0 +1,87 @@
+@charset "UTF-8";
+
+/* =========================================================
+   会社概要ページ専用（company.html）
+   ========================================================= */
+.company-section { padding: 100px 0; position: relative; overflow: hidden; }
+.company-card {
+  background: var(--color-white);
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+  border: 1px solid #EAEAEA;
+  border-top: 5px solid var(--color-main);
+  overflow: hidden;
+  position: relative;
+  z-index: 2;
+}
+.company-table { width: 100%; border-collapse: collapse; }
+.company-table tr {
+  border-bottom: 1px solid #EAEAEA;
+  transition: background-color 0.25s ease, opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.company-table tr.row-reveal { opacity: 0; transform: translateY(32px); }
+.company-table tr.row-reveal.is-visible { opacity: 1; transform: translateY(0); }
+.company-table tr:last-child { border-bottom: none; }
+.company-table tr:hover { background-color: rgba(234, 245, 237, 0.35); }
+.company-table th {
+  width: 26%;
+  padding: 26px 32px;
+  text-align: left;
+  font-size: 18.5px !important;
+  font-weight: 800 !important;
+  color: #161E19;
+  background-color: var(--color-bg-gray);
+  vertical-align: top;
+  border-right: 1px solid #EAEAEA;
+  letter-spacing: 0.04em;
+}
+.company-table td {
+  padding: 26px 36px;
+  font-size: 18.5px !important;
+  font-weight: 700 !important;
+  color: #1F2622;
+  line-height: 2.0 !important;
+  letter-spacing: 0.03em;
+  vertical-align: top;
+}
+
+.branch-block { margin-bottom: 24px; padding-bottom: 24px; border-bottom: 1px dashed #DCDCDC; }
+.branch-block:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.branch-name {
+  font-size: 19px !important;
+  font-weight: 800 !important;
+  color: var(--color-main);
+  margin-bottom: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.branch-name::before { content: ''; display: inline-block; width: 9px; height: 9px; background-color: var(--color-main); border-radius: 50%; }
+.branch-contact { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 6px; font-weight: 700; color: #161E19; }
+
+.detail-list { padding-left: 22px; list-style: disc; }
+.detail-list li { margin-bottom: 8px; }
+.detail-list li:last-child { margin-bottom: 0; }
+
+/* =========================================================
+   Responsive（会社概要ページ・スマホ対応）
+   ========================================================= */
+@media (max-width: 768px) {
+  .company-section { padding: 70px 0; }
+  .company-table, .company-table tbody, .company-table tr, .company-table th, .company-table td { display: block; width: 100%; }
+  .company-table th {
+    border-right: none;
+    border-bottom: 1px solid #EAEAEA;
+    padding: 16px 20px 10px;
+    background-color: var(--color-bg-gray);
+    color: var(--color-main);
+    font-size: 16.5px !important;
+  }
+  .company-table td {
+    padding: 16px 20px 22px;
+    font-size: 16.5px !important;
+    line-height: 1.9 !important;
+  }
+  .branch-name { font-size: 17px !important; }
+  .branch-contact { flex-direction: column; gap: 4px; }
+}

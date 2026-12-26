@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お問い合わせ | 新宮運送株式会社</title>
+<link rel="canonical" href="https://shinguuunsou.com/pages/contact.html">
+<meta name="description" content="新宮運送株式会社へのお問い合わせページ。輸送・物流サービスのご相談や採用へのご応募など、お電話またはWEBフォームよりお気軽にお問い合わせください。">
+<meta property="og:title" content="お問い合わせ | 新宮運送株式会社">
+<meta property="og:description" content="新宮運送株式会社へのお問い合わせページ。輸送・物流サービスのご相談や採用へのご応募など、お電話またはWEBフォームよりお気軽にお問い合わせください。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://shinguuunsou.com/pages/contact.html">
+<meta property="og:image" content="https://shinguuunsou.com/images/index-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/contact.css">
+</head>
+<body>
+
+  <!-- ページ開演トランジション幕 -->
+  <div class="page-curtain" id="pageCurtain">
+    <div class="page-curtain-en">Contact</div>
+    <div class="page-curtain-ja">お問い合わせ</div>
+    <div class="page-curtain-bar"></div>
+  </div>
+
+  <!-- 共通Header（main.jsで自動出力） -->
+  <header class="header"></header>
+
+  <!-- 2. サブページ ヒーローセクション -->
+  <section class="page-hero">
+    <div class="page-hero-grid"><span></span><span></span><span></span></div>
+    <div class="page-hero-shimmer"></div>
+    <div class="page-hero-particles"><i></i><i></i><i></i><i></i></div>
+    <div class="page-hero-streak"></div>
+    <div class="page-hero-bg">
+      <img src="../images/contact-1.jpg" alt="新宮運送株式会社 お問い合わせイメージ">
+    </div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <div class="hero-title-mask">
+        <h1 class="page-title">お問い合わせ</h1>
+      </div>
+      <p class="page-subtitle">Contact Us</p>
+    </div>
+  </section>
+
+  <!-- 3. パンくずリスト -->
+  <div class="breadcrumbs">
+    <div class="container">
+      <a href="../index.html">TOP</a> &gt; お問い合わせ
+    </div>
+  </div>
+
+  <!-- 4. お問い合わせ 本文 -->
+  <section class="contact-section">
+    <div class="bg-typography-wrapper">
+      <div class="bg-typography">CONTACT</div>
+    </div>
+
+    <div class="container">
+      <div class="lead-message reveal-up">
+        <p>輸送・物流サービスに関するご相談や、採用・募集要項へのご応募、地域活動についてなど、<br>
+        お電話または下記のWEBお問い合わせフォームよりお気軽にお問い合わせください。</p>
+      </div>
+
+      <!-- お電話でのお問い合わせ -->
+      <h2 class="tel-section-title reveal-up">お電話でのお問い合わせ</h2>
+      <div class="tel-grid">
+        <div class="tel-card reveal-up delay-1">
+          <span class="tel-badge">HEAD OFFICE</span>
+          <div class="tel-office-name">本社（新宮本社）</div>
+          <a href="tel:0735216141" class="tel-number">0735-21-6141</a>
+          <p class="tel-address">〒647-0053<br>和歌山県新宮市五新8番53号</p>
+        </div>
+
+        <div class="tel-card reveal-up delay-2">
+          <span class="tel-badge">BRANCH OFFICE</span>
+          <div class="tel-office-name">田辺営業所</div>
+          <a href="tel:0739475685" class="tel-number">0739-47-5685</a>
+          <p class="tel-address">〒649-2103<br>和歌山県西牟婁郡上富田町生馬字西山294-30</p>
+        </div>
+
+        <div class="tel-card reveal-up delay-3">
+          <span class="tel-badge">LOGISTICS CENTER</span>
+          <div class="tel-office-name">コカ・コーラ田辺事業部</div>
+          <a href="tel:05030852852" class="tel-number">050-3085-2852</a>
+          <p class="tel-address">〒646-0011<br>和歌山県田辺市新庄町1845番地</p>
+        </div>
+      </div>
+
+      <!-- WEBお問い合わせフォーム -->
+      <div class="form-card reveal-up" id="contactFormCard">
+        <div class="form-header">
+          <span class="form-label-tag">WEB FORM</span>
+          <h2>WEBお問い合わせフォーム</h2>
+          <p>必要事項をご入力のうえ、「送信する」ボタンを押してください。</p>
+        </div>
+
+        <form id="contactForm" action="../mail.php" method="POST" novalidate>
+          <!-- 迷惑メール対策（人には見えない入力欄。入力があった送信は破棄されます） -->
+          <div style="position:absolute; left:-9999px; top:-9999px;" aria-hidden="true">
+            <label>この欄は入力しないでください<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          </div>
+          <!-- お名前 & フリガナ -->
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-group-label" for="userName">
+                <span>お名前</span>
+                <span class="badge-req">必須</span>
+              </label>
+              <input type="text" id="userName" name="userName" class="form-control" placeholder="例：新宮 太郎" required>
+              <div class="error-msg" id="errUserName">お名前を入力してください。</div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-group-label" for="userKana">
+                <span>フリガナ</span>
+                <span class="badge-opt">任意</span>
+              </label>
+              <input type="text" id="userKana" name="userKana" class="form-control" placeholder="例：シングウ タロウ">
+            </div>
+          </div>
+
+          <!-- 貴社名・団体名 -->
+          <div class="form-group">
+            <label class="form-group-label" for="companyName">
+              <span>貴社名・団体名</span>
+              <span class="badge-opt">任意</span>
+            </label>
+            <input type="text" id="companyName" name="companyName" class="form-control" placeholder="例：株式会社〇〇物流（個人の方は空欄で構いません）">
+          </div>
+
+          <!-- メールアドレス & お電話番号 -->
+          <div class="form-row-2">
+            <div class="form-group">
+              <label class="form-group-label" for="userEmail">
+                <span>メールアドレス</span>
+                <span class="badge-req">必須</span>
+              </label>
+              <input type="email" id="userEmail" name="userEmail" class="form-control" placeholder="例：info@example.com" required>
+              <div class="error-msg" id="errUserEmail">正しいメールアドレスを入力してください。</div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-group-label" for="userTel">
+                <span>お電話番号</span>
+                <span class="badge-opt">任意</span>
+              </label>
+              <input type="tel" id="userTel" name="userTel" class="form-control" placeholder="例：0735-21-6141">
+            </div>
+          </div>
+
+          <!-- お問い合わせ内容 -->
+          <div class="form-group">
+            <label class="form-group-label" for="userMessage">
+              <span>お問い合わせ内容</span>
+              <span class="badge-req">必須</span>
+            </label>
+            <textarea id="userMessage" name="userMessage" class="form-control" placeholder="お問い合わせ内容をご記入ください。" required></textarea>
+            <div class="error-msg" id="errUserMessage">お問い合わせ内容を入力してください。</div>
+          </div>
+
+          <!-- 個人情報の取り扱い同意 -->
+          <div class="privacy-box">
+            <label class="privacy-check" for="privacyAgree">
+              <input type="checkbox" id="privacyAgree" required>
+              <span><a href="privacy.html" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; color: inherit;">個人情報の取り扱い</a>に同意する（お問い合わせ対応のみに使用いたします）</span>
+            </label>
+            <div class="error-msg" id="errPrivacyAgree" style="text-align: center;">送信するには同意チェックが必要です。</div>
+          </div>
+
+          <div class="submit-wrap">
+            <button type="submit" class="btn-submit">送信する</button>
+          </div>
+        </form>
+
+        <!-- 送信完了画面 -->
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">✓</div>
+          <h3>お問い合わせを受け付けました</h3>
+          <p>新宮運送株式会社へお問い合わせいただき、誠にありがとうございます。<br>
+          内容を確認のうえ、担当者より折り返しご連絡いたします。</p>
+          <div class="summary-box" id="summaryBox"></div>
+          <button type="button" class="btn-reset" id="btnResetForm">別のお問い合わせを送る</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 共通Footer（main.jsで自動出力） -->
+  <footer class="footer"></footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

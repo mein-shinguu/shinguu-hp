@@ -1,0 +1,216 @@
+@charset "UTF-8";
+
+/* =========================================================
+   プライバシーポリシーページ専用（privacy.html）
+   ========================================================= */
+.privacy-card {
+  background-color: var(--color-white);
+  border-radius: 16px;
+  padding: 55px 60px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+  border: 1px solid #EAEAEA;
+  border-top: 5px solid var(--color-main);
+  position: relative;
+  z-index: 2;
+}
+
+.privacy-article {
+  padding-bottom: 34px;
+  margin-bottom: 34px;
+  border-bottom: 1px solid #ECECEC;
+}
+
+.privacy-article:last-of-type {
+  padding-bottom: 0;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.privacy-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 21px;
+  font-weight: 900;
+  color: var(--color-dark);
+  margin-bottom: 14px;
+  line-height: 1.45;
+}
+
+.privacy-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--color-main);
+  color: var(--color-white);
+  font-family: "Montserrat", sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.privacy-article p {
+  font-size: 15.5px;
+  line-height: 1.95;
+  color: var(--color-text);
+}
+
+.privacy-list {
+  margin-top: 14px;
+  padding: 18px 22px;
+  background-color: var(--color-bg-gray);
+  border-radius: 10px;
+  border-left: 4px solid var(--color-main);
+}
+
+.privacy-list li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--color-text);
+  margin-bottom: 8px;
+}
+
+.privacy-list li:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-main);
+}
+
+/* お問い合わせ窓口ボックス */
+.privacy-contact-box {
+  margin-top: 18px;
+  padding: 24px 28px;
+  background-color: var(--color-main-light);
+  border: 1px solid rgba(0, 135, 60, 0.25);
+  border-radius: 12px;
+}
+
+.privacy-company {
+  font-size: 17px;
+  font-weight: 900;
+  color: var(--color-main);
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed rgba(0, 135, 60, 0.35);
+}
+
+.privacy-contact-list {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 8px 16px;
+  font-size: 15px;
+}
+
+.privacy-contact-list dt {
+  font-weight: 800;
+  color: var(--color-dark);
+}
+
+.privacy-contact-list dd {
+  color: var(--color-text);
+}
+
+.privacy-contact-list dd a {
+  color: var(--color-main);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.privacy-contact-list dd a:hover {
+  color: var(--color-main-hover);
+}
+
+.privacy-date {
+  margin-top: 36px;
+  text-align: right;
+  font-size: 14px;
+  font-weight: 700;
+  color: #666666;
+}
+
+/* =========================================================
+   Responsive（768px以下のスマホ表示のみ適用）
+   ========================================================= */
+@media (max-width: 768px) {
+  .privacy-card {
+    padding: 28px 18px;
+    border-radius: 14px;
+  }
+
+  .privacy-article {
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+  }
+
+  .privacy-heading {
+    font-size: 18px;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .privacy-num {
+    width: 28px;
+    height: 28px;
+    font-size: 13px;
+  }
+
+  .privacy-article p {
+    font-size: 14.5px;
+    line-height: 1.85;
+  }
+
+  .privacy-list {
+    padding: 14px 16px;
+    margin-top: 12px;
+  }
+
+  .privacy-list li {
+    font-size: 14px;
+    line-height: 1.75;
+    padding-left: 15px;
+  }
+
+  .privacy-contact-box {
+    padding: 18px 16px;
+  }
+
+  .privacy-company {
+    font-size: 15.5px;
+    margin-bottom: 12px;
+  }
+
+  .privacy-contact-list {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    font-size: 14px;
+  }
+
+  .privacy-contact-list dt {
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--color-main);
+  }
+
+  .privacy-contact-list dt:first-of-type {
+    margin-top: 0;
+  }
+
+  .privacy-date {
+    margin-top: 24px;
+    font-size: 13px;
+  }
+}

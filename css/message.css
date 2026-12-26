@@ -1,0 +1,95 @@
+@charset "UTF-8";
+
+/* =========================================================
+   社長メッセージページ専用（message.html）
+   ========================================================= */
+.message-section { padding: 100px 0; position: relative; overflow: hidden; }
+.message-vision { text-align: center; margin-bottom: 60px; position: relative; z-index: 2; }
+.message-vision h2 {
+  font-size: 38px;
+  color: var(--color-main);
+  margin-bottom: 24px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+}
+.message-vision p {
+  font-size: 21px !important;
+  font-weight: 700 !important;
+  color: #161E19;
+  line-height: 1.95;
+  letter-spacing: 0.04em;
+}
+
+.message-content-box {
+  display: flex;
+  gap: 56px;
+  align-items: flex-start;
+  background: var(--color-white);
+  padding: 60px 64px;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+  border: 1px solid #EAEAEA;
+  border-top: 5px solid var(--color-main);
+  position: relative;
+  z-index: 2;
+}
+.message-photo {
+  flex: 0 0 38%;
+  position: sticky;
+  top: 110px;
+}
+.photo-wrap {
+  width: 100%;
+  aspect-ratio: 4 / 3.8;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  background-color: #E0E0E0;
+}
+.photo-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+.photo-wrap:hover img { transform: scale(1.03); }
+
+.message-text { flex: 1; }
+.message-text p {
+  font-size: 19px !important;
+  font-weight: 700 !important;
+  line-height: 2.15 !important;
+  letter-spacing: 0.04em;
+  margin-bottom: 30px;
+  color: #1F2622;
+}
+.message-sign {
+  margin-top: 44px;
+  text-align: right;
+  font-size: 18px !important;
+  font-weight: 700;
+  color: var(--color-dark);
+  border-top: 1px dashed #EAEAEA;
+  padding-top: 28px;
+}
+.message-sign .name {
+  display: block;
+  font-size: 36px;
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  font-weight: 900;
+  margin-top: 10px;
+  letter-spacing: 0.12em;
+}
+
+/* =========================================================
+   Responsive（社長メッセージページ・スマホ対応）
+   ========================================================= */
+@media (max-width: 768px) {
+  .message-section { padding: 70px 0; }
+  .message-content-box { flex-direction: column; padding: 32px 22px; gap: 30px; }
+  .message-vision h2 { font-size: 26px; }
+  .message-vision p { font-size: 17.5px !important; line-height: 1.85; }
+  .message-photo { position: static; flex: none; width: 100%; max-width: 360px; margin: 0 auto; }
+  .message-text p {
+    font-size: 17px !important;
+    line-height: 2.0 !important;
+    margin-bottom: 24px;
+  }
+  .message-sign { font-size: 16px !important; }
+  .message-sign .name { font-size: 30px; }
+}
