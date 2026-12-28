@@ -58,6 +58,69 @@
   margin-bottom: 30px;
   color: #1F2622;
 }
+.message-lead {
+  font-size: 26px;
+  font-weight: 900;
+  color: var(--color-main);
+  letter-spacing: 0.06em;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.message-lead::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-main), transparent);
+  border-radius: 2px;
+}
+.message-lead-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--color-main-light);
+  border: 2px solid var(--color-main);
+  font-size: 22px;
+}
+.message-text p.message-intro {
+  font-size: 17px !important;
+  font-weight: 500 !important;
+  line-height: 2.1 !important;
+  color: #3A423D;
+}
+.message-quote {
+  position: relative;
+  margin: 36px 0 8px;
+  padding: 44px 40px 36px;
+  background: linear-gradient(160deg, var(--color-main-light), #FFFFFF 70%);
+  border-radius: 16px;
+  border-left: 6px solid var(--color-main);
+}
+.message-quote::before {
+  content: "\201C";
+  position: absolute;
+  top: -6px;
+  left: 22px;
+  font-family: Georgia, "Yu Mincho", serif;
+  font-size: 84px;
+  line-height: 1;
+  color: var(--color-main);
+  opacity: 0.28;
+}
+.message-quote p {
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", "Noto Serif JP", serif;
+  font-size: 23px !important;
+  font-weight: 700 !important;
+  line-height: 2.05 !important;
+  letter-spacing: 0.05em;
+  margin-bottom: 0;
+  color: #161E19;
+}
 .message-sign {
   margin-top: 44px;
   text-align: right;
@@ -90,6 +153,11 @@
     line-height: 2.0 !important;
     margin-bottom: 24px;
   }
+  .message-lead { font-size: 21px; }
+  .message-lead-num { width: 36px; height: 36px; font-size: 19px; }
+  .message-text p.message-intro { font-size: 15.5px !important; }
+  .message-quote { padding: 38px 22px 28px; margin-top: 28px; }
+  .message-quote p { font-size: 18.5px !important; line-height: 1.95 !important; }
   .message-sign { font-size: 16px !important; }
   .message-sign .name { font-size: 30px; }
 }
